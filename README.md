@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository has moved.** career-dashboard-gui is now the `career-dashboard-gui/` folder of [autonomous-career-suite](https://github.com/AhmedKhalifa3/autonomous-career-suite/tree/main/career-dashboard-gui), with its full history. This repository is archived and read-only; please open issues and pull requests there.
+
 # 💼 Career Cockpit — Autonomous Job Scout & Notion GUI Dashboard
 
 > **A modern, dark-mode desktop GUI built with Python and CustomTkinter to control your autonomous job discovery scraper, triage incoming leads, and manage your Notion Discovery Inbox with one-click actions.**
